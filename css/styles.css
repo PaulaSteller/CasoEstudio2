@@ -1,0 +1,22 @@
+/* Ajustes propios encima de Bootstrap, nada muy elaborado */
+
+body {
+    background-color: #f4f6f9;
+}
+
+.contenedor-form {
+    max-width: 420px;
+    margin: 80px auto;
+}
+
+.card-taller {
+    height: 100%;
+}
+
+.mensaje-alerta {
+    margin-bottom: 15px;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
