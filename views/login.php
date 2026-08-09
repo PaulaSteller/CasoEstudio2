@@ -9,46 +9,57 @@ session_start();
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Iniciar sesión</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="../css/styles.css">
 </head>
 
 <body>
 
-    <div class="contenedor">
+    <div class="container contenedor-form">
 
-        <h1>Iniciar sesión</h1>
+        <div class="card shadow-sm p-4">
 
-        <?php
-        if (isset($_SESSION["mensaje"])) {
-            echo "<p>" . $_SESSION["mensaje"] . "</p>";
-            unset($_SESSION["mensaje"]);
-        }
-        ?>
+            <h1 class="h3 mb-3 text-center">Iniciar sesión</h1>
 
-        <form action="../controllers/AuthController.php?accion=login" method="POST">
+            <?php
+            if (isset($_SESSION["mensaje"])) {
+                echo '<div class="alert alert-info mensaje-alerta">' . $_SESSION["mensaje"] . '</div>';
+                unset($_SESSION["mensaje"]);
+            }
+            ?>
 
-            <input
-                type="email"
-                name="correo"
-                placeholder="Correo electrónico"
-                required>
+            <form action="../controllers/AuthController.php?accion=login" method="POST">
 
-            <input
-                type="password"
-                name="password"
-                placeholder="Contraseña"
-                required>
+                <div class="mb-3">
+                    <input
+                        type="email"
+                        class="form-control"
+                        name="correo"
+                        placeholder="Correo electrónico"
+                        required>
+                </div>
 
-            <button type="submit">
-                Ingresar
-            </button>
+                <div class="mb-3">
+                    <input
+                        type="password"
+                        class="form-control"
+                        name="password"
+                        placeholder="Contraseña"
+                        required>
+                </div>
 
-        </form>
+                <button type="submit" class="btn btn-primary w-100">
+                    Ingresar
+                </button>
 
-        <p>
-            ¿No tienes cuenta?
-            <a href="registro.php">Registrarse</a>
-        </p>
+            </form>
+
+            <p class="text-center mt-3 mb-0">
+                ¿No tienes cuenta?
+                <a href="registro.php">Registrarse</a>
+            </p>
+
+        </div>
 
     </div>
 
