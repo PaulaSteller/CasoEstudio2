@@ -28,3 +28,8 @@ INSERT INTO talleres (nombre, descripcion, cupos) VALUES
 ('Base de Datos', 'Fundamentos de bases de datos y SQL', 3),
 ('Ciberseguridad', 'Conceptos básicos de seguridad informática', 4),
 ('Inteligencia Artificial', 'Introducción a la inteligencia artificial', 2);
+
+-- Usuario administrador de prueba.
+-- Correo: admin@caso2.com | Contraseña: Admin123!
+INSERT INTO usuarios (nombre, correo, password, rol) VALUES
+('Administrador', 'admin@caso2.com', '$2b$12$fRN4xaDoSIFD3J7UCsaOGuOxa6uHg93E2FLJ0LSmaIg8QSHcQS0M.', 'administrador');
